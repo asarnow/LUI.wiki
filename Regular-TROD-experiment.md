@@ -15,4 +15,4 @@
         Collect trans
         Diff flash and trans
         Display diff and write to data file`
-__Note: 'time' and 'average' loops can be swapped?
+__Note: 'time' and 'average' loops can be swapped?__
