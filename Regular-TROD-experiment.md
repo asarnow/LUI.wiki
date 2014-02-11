@@ -8,4 +8,11 @@
 
 ## Experimental schemes
 ### Basic TROD
-`for each time point:`
+`for each time point t:
+    Set B delay to t
+    for 1 to no. averages:
+        Collect flash
+        Collect trans
+        Diff flash and trans
+        Display diff and write to data file`
+__Note: 'time' and 'average' loops can be swapped?
