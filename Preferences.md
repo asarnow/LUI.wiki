@@ -1,2 +1,0 @@
-## General
-* Default save location
