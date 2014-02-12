@@ -17,4 +17,4 @@ These options should be in a separate preferences or settings dialog, not the ma
 * Camera equilibration temperature
 
 ## DDGs
-* Configured DDGs (GPIB addresses, delay naming)
+* Configured DDGs (DDG type, GPIB or serial addresses, delay naming, etc.)
