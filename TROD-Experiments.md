@@ -22,6 +22,7 @@
    Draw result in plotting area, according to configuration.
 * `Write to file`
    Save result to data file, according to desired format.
+* `Pump` Command syringe pump to pump specified volume.
 
 ### Basic TROD
 ```
@@ -49,7 +50,7 @@ for each time point t:
 ```
 
 ### TROD segregated
-````
+```
 for each time point t:
     Set B delay to t
     for 1 to (no. averages)/2:
@@ -63,3 +64,11 @@ for each time point t:
     Display diff
     Write to data file
 ```
+
+### TROD with flow-flash
+```
+for each time point t:
+    Set B delay to t
+    [Initial pump to clear lines]
+    (Run any scheme, insert Pump before any Collect)
+    
