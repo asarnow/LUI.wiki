@@ -46,7 +46,7 @@ for each time point t:
     Divide accumulators by no. averages
     Diff accumulated flash and trans
     Display diff
-    Write to data file
+    Write to data file (diff'd accumulators, accumulators or both)
 ```
 
 ### TROD segregated
