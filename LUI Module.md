@@ -1,13 +1,14 @@
-# LUI application module
 * ParentForm
 * Home (?)
-* OD/OA
-    * Single spec
+* Spectrum
+    * Single or averaged spec
 * TROS
     * Experiment from times file (async)
     * Kinetic scan method
     * Single shot with input time
-* Grating Align (Profile optimization)
+* Alignment
+    * Grating position
+    * Profile optimization
 * Residuals
 * Calibration
 * Laser Power
