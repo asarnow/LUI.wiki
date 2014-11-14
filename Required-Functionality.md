@@ -1,5 +1,14 @@
-# List of required functionalities in LUI
+# Ribbon Dialog
+* Home (?)
+* OD/OA
+    * Single spec
+* TROS
+    * Experiment from times file (async)
+    * Kinetic scan method
+    * Single shot with input time
+* Grating Align (Profile optimization)
+* Residuals
 * Calibration
-* Dark adjust
-* TROD control
-* FF control
+* Laser Power
+* Options
+    * Initialization
